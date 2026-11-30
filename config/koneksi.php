@@ -2,7 +2,7 @@
 $host = "localhost";
 $user = "root";
 $pass = ""; // Kosongkan jika password root XAMPP Anda default
-$db   = "lpk_db";
+$db   = "capybara";
 
 $conn = new mysqli($host, $user, $pass, $db);
 
